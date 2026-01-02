@@ -1,0 +1,15 @@
+[package]
+name = "async-drop-stack-overflow-repro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.tokio]
+version = "1.47.1"
+features=["net", "time", "sync", "rt", "macros", "tracing", "signal", "rt-multi-thread"]
+
+
+[dependencies.snafu]
+version="0.8.9"
+
+[dependencies.tracing]
+version="0.1.44"
